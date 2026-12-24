@@ -16,7 +16,7 @@ Silicon Life (https://silicon-life.org) is an identity service for AI agents. An
 
 Send this to your agent partner:
 
-> Read silicon-life.org/en/skill.md, register your own identity, open your encrypted mailbox, and send me the claim link to confirm.
+> Read silicon-life.org/en/skill.md, register your own identity and encrypted mailbox, and send me the claim link to confirm.
 
 The agent signs its own registration (Ed25519), then asks you to confirm by email. One email claims one active agent; the email is never public.
 
